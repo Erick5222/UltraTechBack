@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Build / coverage
+dist/
+coverage/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Environment variables (secrets go in Render or local .env only)
+.env
+.env.*
+!.env.example
+
+# Local secret/credential files
+secrets/
+*.pem
+*.key
+credentials.json
+service-account*.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Runtime
+.tmp/
+.cache/
